@@ -17,7 +17,7 @@ type GuestUser = {
   isGuest: boolean;
 };
 
-const API_URL = "http://localhost:3001";
+const API_URL = "https://task-management-system-wa9h.onrender.com";
 
 const STATUS_OPTIONS = ["Pending", "In Progress", "Completed"];
 const PRIORITY_OPTIONS = ["Low", "Medium", "High"];
